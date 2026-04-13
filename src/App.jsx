@@ -11,7 +11,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      {/* Header */}
+     
       <header className="bg-blue-600 text-white py-8 px-4 text-center shadow-md">
         <h1 className="text-3xl font-bold tracking-tight">🎬 Movie Explorer</h1>
         <p className="text-blue-100 mt-1 text-sm">Browse and search popular movies</p>
@@ -20,7 +20,7 @@ export default function App() {
         </div>
       </header>
 
-      {/* Main Content */}
+      
       <main className="max-w-7xl mx-auto px-4 py-8">
         {loading ? (
           <LoadingSpinner />
@@ -31,7 +31,7 @@ export default function App() {
         )}
       </main>
 
-      {/* Footer */}
+      
       <footer className="text-center text-gray-400 text-xs py-6 mt-8 border-t">
         Data from <a href="https://www.themoviedb.org" className="underline">TMDB</a>
       </footer>
