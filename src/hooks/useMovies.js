@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from "react";
 
 const BASE_URL = "https://api.themoviedb.org/3";
-const TOKEN = import.meta.env.VITE_TMDB_TOKEN;
+const TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJiYjk0MWU5NDEwMDllNzZkNmVhZTE2NzU3MjI5OTAwYSIsIm5iZiI6MTc3NjA5NjA0NC44MDYwMDAyLCJzdWIiOiI2OWRkMTMyY2I2NzBkYjA4YWM5Yjg2MzUiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.IH0LdHMmSYrpR2mA1CRl2zTDdt30PCw3y7I4rI1jJhI";
 
 const headers = {
   Authorization: `Bearer ${TOKEN}`,
